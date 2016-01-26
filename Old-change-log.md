@@ -23,7 +23,7 @@
 + Change : Removed "SimpleD.SimpleD" now just use "SimpleD.Group". 
 + Change : The helper functions are now in a seperate file. (Can be put in same file if desired.) 
 + Fixed : Property is now a class. Fixed a few bugs because structures are not reference type. 
-+ Fixed : GetValue(ByRef Control, ByRef Value) Nolonger crashes if value did not convert properly. (Can be found at: https://code.google.com/p/simpled/wiki/control_helper) 
++ Fixed : GetValue(ByRef Control, ByRef Value) Nolonger crashes if value did not convert properly. (Can be found at: https://github.com/RaymondEllis/SimpleD/wiki/WinForms-Control-Helper) 
 + Fixed : ToFile now creates dir if it does not exist.
 
 **0.991** 5-8-2011 Stable 
